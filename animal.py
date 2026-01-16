@@ -1,7 +1,7 @@
 import sys
 
 def default():
-    print('hello,I am master')
+    print('hello,I am dog')
 
 def main():
     default()
